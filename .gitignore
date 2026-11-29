@@ -1,1 +1,8 @@
 .DS_Store
+.env
+archive-api/.env
+archive-api/var/
+archive-api/originals/*
+!archive-api/originals/.gitkeep
+archive-api/public/media/*
+!archive-api/public/media/.gitkeep

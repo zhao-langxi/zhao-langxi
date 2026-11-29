@@ -1,0 +1,6 @@
+.git
+**/.DS_Store
+archive-api/.env
+archive-api/var
+archive-api/originals
+archive-api/public/media
