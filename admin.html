@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Edit placeholder titles and alt text in the local Madrid photo archive.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+  <link rel="canonical" href="https://zhao-langxi.github.io/zhao-langxi/admin.html">
+  <title>Edit archive placeholders · 赵郎溪</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">赵郎溪<span>Zhao Langxi · archive editor</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="photos.html">Madrid photos</a>
+        <a href="archive.html">Archive</a>
+        <a href="xiaohui.html">XiaoHui brief</a>
+        <a href="portfolio.pdf">Plate book</a>
+        <a href="https://www.instagram.com/zhao.langxi/" rel="noopener noreferrer">Instagram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section" id="content">
+    <div class="wrap stack">
+      <h1>Edit placeholders</h1>
+      <p>
+        This talks to the PHP app on the same origin. It is not available on GitHub Pages.
+        The list is the <code>photos_missing_alt</code> view: empty alt text, or alt text that still starts with TODO.
+      </p>
+      <p id="status" role="status" aria-live="polite">Loading the editor.</p>
+
+      <section id="signed-out" hidden>
+        <h2>Sign in</h2>
+        <form id="login-form">
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+          </div>
+          <button class="btn" type="submit">Sign in</button>
+        </form>
+      </section>
+
+      <section id="signed-in" hidden>
+        <p><button type="button" class="btn btn-ghost" id="sign-out">Sign out</button></p>
+        <h2>Still missing alt text</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Photos whose alt text is still a placeholder</caption>
+            <thead>
+              <tr>
+                <th scope="col">File</th>
+                <th scope="col">Title</th>
+                <th scope="col">Alt text</th>
+                <th scope="col">Edit</th>
+              </tr>
+            </thead>
+            <tbody id="missing-body"></tbody>
+          </table>
+        </div>
+        <p id="missing-empty" hidden>None of the rows are still marked TODO.</p>
+
+        <form id="editor-form">
+          <div id="editor" hidden>
+            <h2>Selected photo</h2>
+            <div class="field">
+              <label for="title">Title</label>
+              <input id="title" name="title" type="text" maxlength="120" required aria-describedby="title-error">
+              <p id="title-error" class="field-error"></p>
+            </div>
+            <div class="field">
+              <label for="alt-text">Alt text</label>
+              <textarea id="alt-text" name="altText" maxlength="300" aria-describedby="alt-error"></textarea>
+              <p id="alt-error" class="field-error"></p>
+            </div>
+            <div class="field">
+              <label for="caption">Caption</label>
+              <textarea id="caption" name="caption" maxlength="300" aria-describedby="caption-error"></textarea>
+              <p id="caption-error" class="field-error"></p>
+            </div>
+            <fieldset>
+              <legend>Tags</legend>
+              <div id="tags" class="tag-list"></div>
+            </fieldset>
+            <button class="btn" type="submit" id="save">Save</button>
+          </div>
+        </form>
+      </section>
+
+      <p class="note"><a href="archive.html">Back to the archive</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© Jade Zhao · 赵郎溪</p>
+      <p><a href="./">Home</a> · <a href="archive.html">Archive</a></p>
+    </div>
+  </footer>
+  <script type="module" src="js/archive/admin.js"></script>
+</body>
+</html>

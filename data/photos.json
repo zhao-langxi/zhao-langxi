@@ -1,0 +1,498 @@
+{
+    "note": "Placeholder catalogue for the archive demo. Titles, alt text, captions, places, and tags are TODO. The curated captions stay on photos.html.",
+    "source": "static-fallback",
+    "places": [
+        {
+            "id": 1,
+            "name": "TODO place"
+        },
+        {
+            "id": 2,
+            "name": "TODO place 2"
+        }
+    ],
+    "tags": [
+        {
+            "id": 1,
+            "name": "TODO tag"
+        }
+    ],
+    "photos": [
+        {
+            "id": 1,
+            "filename": "madrid_001.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [
+                {
+                    "id": 1,
+                    "name": "TODO tag"
+                }
+            ],
+            "src": "photos/madrid/madrid_001.jpg",
+            "webp": "photos/madrid/madrid_001.webp",
+            "width": 900,
+            "height": 1200
+        },
+        {
+            "id": 2,
+            "filename": "madrid_004.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [
+                {
+                    "id": 1,
+                    "name": "TODO tag"
+                }
+            ],
+            "src": "photos/madrid/madrid_004.jpg",
+            "webp": "photos/madrid/madrid_004.webp",
+            "width": 900,
+            "height": 1200
+        },
+        {
+            "id": 3,
+            "filename": "madrid_025.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [
+                {
+                    "id": 1,
+                    "name": "TODO tag"
+                }
+            ],
+            "src": "photos/madrid/madrid_025.jpg",
+            "webp": "photos/madrid/madrid_025.webp",
+            "width": 1026,
+            "height": 1026
+        },
+        {
+            "id": 4,
+            "filename": "madrid_028.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [
+                {
+                    "id": 1,
+                    "name": "TODO tag"
+                }
+            ],
+            "src": "photos/madrid/madrid_028.jpg",
+            "webp": "photos/madrid/madrid_028.webp",
+            "width": 1200,
+            "height": 1200
+        },
+        {
+            "id": 5,
+            "filename": "madrid_033.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [
+                {
+                    "id": 1,
+                    "name": "TODO tag"
+                }
+            ],
+            "src": "photos/madrid/madrid_033.jpg",
+            "webp": "photos/madrid/madrid_033.webp",
+            "width": 1200,
+            "height": 1200
+        },
+        {
+            "id": 6,
+            "filename": "madrid_044.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [
+                {
+                    "id": 1,
+                    "name": "TODO tag"
+                }
+            ],
+            "src": "photos/madrid/madrid_044.jpg",
+            "webp": "photos/madrid/madrid_044.webp",
+            "width": 1200,
+            "height": 1070
+        },
+        {
+            "id": 7,
+            "filename": "madrid_052.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [
+                {
+                    "id": 1,
+                    "name": "TODO tag"
+                }
+            ],
+            "src": "photos/madrid/madrid_052.jpg",
+            "webp": "photos/madrid/madrid_052.webp",
+            "width": 1200,
+            "height": 1200
+        },
+        {
+            "id": 8,
+            "filename": "madrid_067.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_067.jpg",
+            "webp": "photos/madrid/madrid_067.webp",
+            "width": 1200,
+            "height": 900
+        },
+        {
+            "id": 9,
+            "filename": "madrid_099.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_099.jpg",
+            "webp": "photos/madrid/madrid_099.webp",
+            "width": 1200,
+            "height": 900
+        },
+        {
+            "id": 10,
+            "filename": "madrid_108.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_108.jpg",
+            "webp": "photos/madrid/madrid_108.webp",
+            "width": 901,
+            "height": 1200
+        },
+        {
+            "id": 11,
+            "filename": "madrid_116.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_116.jpg",
+            "webp": "photos/madrid/madrid_116.webp",
+            "width": 1200,
+            "height": 900
+        },
+        {
+            "id": 12,
+            "filename": "madrid_148.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_148.jpg",
+            "webp": "photos/madrid/madrid_148.webp",
+            "width": 1200,
+            "height": 900
+        },
+        {
+            "id": 13,
+            "filename": "madrid_156.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_156.jpg",
+            "webp": "photos/madrid/madrid_156.webp",
+            "width": 1200,
+            "height": 675
+        },
+        {
+            "id": 14,
+            "filename": "madrid_180.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_180.jpg",
+            "webp": "photos/madrid/madrid_180.webp",
+            "width": 900,
+            "height": 1200
+        },
+        {
+            "id": 15,
+            "filename": "madrid_212.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_212.jpg",
+            "webp": "photos/madrid/madrid_212.webp",
+            "width": 900,
+            "height": 1200
+        },
+        {
+            "id": 16,
+            "filename": "madrid_228.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_228.jpg",
+            "webp": "photos/madrid/madrid_228.webp",
+            "width": 900,
+            "height": 1200
+        },
+        {
+            "id": 17,
+            "filename": "madrid_249.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_249.jpg",
+            "webp": "photos/madrid/madrid_249.webp",
+            "width": 1200,
+            "height": 900
+        },
+        {
+            "id": 18,
+            "filename": "madrid_265.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_265.jpg",
+            "webp": "photos/madrid/madrid_265.webp",
+            "width": 1200,
+            "height": 1200
+        },
+        {
+            "id": 19,
+            "filename": "madrid_278.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_278.jpg",
+            "webp": "photos/madrid/madrid_278.webp",
+            "width": 900,
+            "height": 1200
+        },
+        {
+            "id": 20,
+            "filename": "madrid_297.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_297.jpg",
+            "webp": "photos/madrid/madrid_297.webp",
+            "width": 900,
+            "height": 1200
+        },
+        {
+            "id": 21,
+            "filename": "madrid_318.jpg",
+            "title": "TODO title",
+            "altText": "TODO alt text",
+            "caption": "TODO caption",
+            "altMissing": true,
+            "place": {
+                "id": 1,
+                "name": "TODO place"
+            },
+            "series": {
+                "id": 1,
+                "title": "TODO series"
+            },
+            "tags": [],
+            "src": "photos/madrid/madrid_318.jpg",
+            "webp": "photos/madrid/madrid_318.webp",
+            "width": 1200,
+            "height": 1200
+        }
+    ]
+}
