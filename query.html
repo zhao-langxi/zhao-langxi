@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Run read-only SQL against the Madrid archive database in the browser.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+  <link rel="canonical" href="https://zhao-langxi.github.io/zhao-langxi/query.html">
+  <title>Query the archive · 赵郎溪</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">赵郎溪<span>Zhao Langxi · SQL in the browser</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="photos.html">Madrid photos</a>
+        <a href="archive.html">Archive</a>
+        <a href="xiaohui.html">XiaoHui brief</a>
+        <a href="portfolio.pdf">Plate book</a>
+        <a href="https://www.instagram.com/zhao.langxi/" rel="noopener noreferrer">Instagram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section" id="content">
+    <div class="wrap stack">
+      <h1>Query the archive</h1>
+      <p>
+        This runs inside the browser with sql.js (SQLite compiled to WebAssembly),
+        using the file built from <code>data/schema.sql</code> and <code>data/seed.sql</code>.
+        It does not need PHP. Only a single <code>SELECT</code> is accepted.
+        The rows are placeholders, not finished captions.
+      </p>
+      <p>
+        There is also a running count per place:
+        <code>SELECT * FROM photos_running_count</code>.
+      </p>
+
+      <div id="samples" class="sample-row" role="group" aria-label="Sample queries"></div>
+
+      <form id="query-form">
+        <div class="field">
+          <label for="sql">SQL</label>
+          <textarea id="sql" name="sql" spellcheck="false"></textarea>
+        </div>
+        <button class="btn" type="submit" id="run">Run</button>
+      </form>
+
+      <p id="query-status" role="status" aria-live="polite">Loading the database.</p>
+      <div id="query-result"></div>
+      <noscript><p>This page needs JavaScript to load the database.</p></noscript>
+
+      <p class="note"><a href="archive.html">Back to the archive</a> · <a href="how-built.html">How this is built</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© Jade Zhao · 赵郎溪</p>
+      <p><a href="./">Home</a> · <a href="archive.html">Archive</a></p>
+    </div>
+  </footer>
+  <script src="js/vendor/sql-wasm.js"></script>
+  <script type="module" src="js/query/main.js"></script>
+</body>
+</html>
