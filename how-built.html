@@ -2,8 +2,12 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="How the Madrid photo archive is built: static pages, SQLite, and a local PHP app.">
+  <meta name="theme-color" content="#f4f1ea">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="赵郎溪">
   <link rel="canonical" href="https://zhao-langxi.github.io/zhao-langxi/how-built.html">
   <title>How this is built · 赵郎溪</title>
   <link rel="stylesheet" href="css/site.css">
@@ -17,6 +21,7 @@
         <a href="./">Home</a>
         <a href="photos.html">Madrid photos</a>
         <a href="archive.html">Archive</a>
+        <a href="query.html">Query</a>
         <a href="xiaohui.html">XiaoHui brief</a>
         <a href="portfolio.pdf">Plate book</a>
         <a href="https://www.instagram.com/zhao.langxi/" rel="noopener noreferrer">Instagram</a>
@@ -96,6 +101,13 @@ php -S localhost:8000 archive-api/router.php</pre>
       <p class="note"><a href="archive.html">Back to the archive</a></p>
     </div>
   </main>
+
+  <nav class="app-tabs" aria-label="App">
+    <a href="./">Home</a>
+    <a href="photos.html">Photos</a>
+    <a href="archive.html">Archive</a>
+    <a href="query.html">Query</a>
+  </nav>
 
   <footer class="site-footer">
     <div class="wrap">
