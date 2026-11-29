@@ -42,6 +42,9 @@ export function createLightbox(dialog, parts) {
     } else if (event.key === "ArrowLeft") {
       event.preventDefault();
       step(-1);
+    } else if (event.key === "Escape") {
+      event.preventDefault();
+      dialog.close();
     }
   });
 

@@ -89,6 +89,7 @@ function photoCard(photo, photos) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "shot";
+  button.setAttribute("aria-label", `${photo.filename}. ${photo.title}. ${photo.altText}`);
   const picture = document.createElement("picture");
   if (photo.displayWebp) {
     const source = document.createElement("source");

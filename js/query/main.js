@@ -71,7 +71,8 @@ function runQuery(sql) {
     const shown = sets[0].values.slice(0, 100);
     renderTable(sets[0].columns, shown);
     const extra = sets[0].values.length > shown.length ? " Showing the first 100." : "";
-    say(`${sets[0].values.length} rows.${extra}`);
+    const noun = sets[0].values.length === 1 ? "row" : "rows";
+    say(`${sets[0].values.length} ${noun}.${extra}`);
   } catch (error) {
     result.replaceChildren();
     say(friendlySqlError(error));

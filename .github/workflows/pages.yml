@@ -7,8 +7,15 @@ on:
       - "index.html"
       - "photos.html"
       - "xiaohui.html"
+      - "archive.html"
+      - "admin.html"
+      - "query.html"
+      - "how-built.html"
       - "portfolio.pdf"
       - "css/**"
+      - "js/**"
+      - "data/photos.json"
+      - "data/archive.db"
       - "photos/**"
       - ".nojekyll"
       - ".github/workflows/pages.yml"
@@ -32,10 +39,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          mkdir -p _site/css _site/photos
-          cp index.html photos.html xiaohui.html portfolio.pdf .nojekyll _site/
+          mkdir -p _site/css _site/photos _site/js _site/data
+          cp index.html photos.html xiaohui.html archive.html admin.html query.html how-built.html portfolio.pdf .nojekyll _site/
           cp -R css/. _site/css/
+          cp -R js/. _site/js/
           cp -R photos/. _site/photos/
+          cp data/photos.json data/archive.db _site/data/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

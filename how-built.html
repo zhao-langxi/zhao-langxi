@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the Madrid photo archive is built: static pages, SQLite, and a local PHP app.">
+  <link rel="canonical" href="https://zhao-langxi.github.io/zhao-langxi/how-built.html">
+  <title>How this is built · 赵郎溪</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">赵郎溪<span>Zhao Langxi · how this is built</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="photos.html">Madrid photos</a>
+        <a href="archive.html">Archive</a>
+        <a href="xiaohui.html">XiaoHui brief</a>
+        <a href="portfolio.pdf">Plate book</a>
+        <a href="https://www.instagram.com/zhao.langxi/" rel="noopener noreferrer">Instagram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section" id="content">
+    <div class="wrap stack">
+      <h1>How this is built</h1>
+      <p>
+        Mostly not a résumé. For roles and projects, see
+        <a href="https://jadexzhao.github.io/jadexzhao/">my portfolio</a>.
+        This page is the wiring of the photo archive.
+      </p>
+
+      <h2>What is on GitHub Pages</h2>
+      <ul>
+        <li><a href="archive.html">Archive</a> searches the 21 files in the browser. If PHP is absent, it reads <code>data/photos.json</code> and says so.</li>
+        <li><a href="query.html">Query the archive</a> loads <code>data/archive.db</code> with sql.js and runs one <code>SELECT</code> at a time.</li>
+        <li><a href="photos.html">Madrid photos</a> is the curated gallery. Its captions are not copied into the database.</li>
+      </ul>
+      <p>Titles, alt text, places, the series name, and the tag in the database are <code>TODO</code>. I have not written the real metadata yet.</p>
+
+      <h2>What is not on GitHub Pages</h2>
+      <p>
+        <a href="admin.html">Edit placeholders</a> needs PHP. Pages cannot run it, so that page will say the app is not running.
+        There is no live API address yet. That is a TODO, not a broken button pretending to be deployed.
+      </p>
+
+      <h2>Shape</h2>
+      <pre>Browser archive.html
+  |  fetch /api/photos
+  |  if that fails, data/photos.json
+  v
+PHP archive-api/router.php          local only, php -S localhost:8000
+  |  PDO prepared statements
+  v
+SQLite archive-api/var/archive.db   created on first run, not in git
+
+Browser query.html
+  |  sql.js + data/archive.db
+  v
+SQLite in the page, PRAGMA query_only = ON</pre>
+
+      <h2>Tables</h2>
+      <p>Places, series, and tags are separate from photos. <code>photo_tags</code> joins photos to tags. Deleting a photo copies the old values into <code>photos_audit</code>. The views count tags and places, list missing alt text, find untagged photos, and rank places.</p>
+      <pre>places ||--o{ photos
+series ||--o{ photos
+photos ||--o{ photo_tags
+tags   ||--o{ photo_tags
+photos ||--o{ photos_audit   (a copy, no foreign key)</pre>
+      <p>The commented SQL is in <code>data/schema.sql</code>. Longer notes sit in <code>data/README.md</code> and <code>archive-api/README.md</code> in the git repo.</p>
+
+      <h2>Run the PHP app locally</h2>
+      <pre>cp archive-api/.env.example archive-api/.env
+php archive-api/scripts/build-images.php
+php -S localhost:8000 archive-api/router.php</pre>
+      <p>Then open <a href="http://localhost:8000/archive.html">localhost:8000/archive.html</a>. The password stays in <code>.env</code>, which is not committed. <code>php -S</code> without the router script does not serve <code>/api</code>.</p>
+
+      <h2>A public PHP host</h2>
+      <p>I have not picked or paid for one. Read the current pricing, privacy, and acceptable-use terms before signing up.</p>
+      <ul>
+        <li><a href="https://fly.io/">Fly.io</a> can run the Dockerfile. Check their current terms.</li>
+        <li><a href="https://render.com/">Render</a> can run a Docker web service. Check their current terms.</li>
+        <li>A machine with PHP 8 and SQLite, if that host’s rules allow it. Do not assume a university server does.</li>
+      </ul>
+
+      <h2>What I would improve next</h2>
+      <ul>
+        <li>Replace every TODO title and alt text, then rebuild <code>data/photos.json</code> if the static copy should match.</li>
+        <li>Put the PHP app on a host, set <code>apiBase</code> in <code>js/config.js</code>, and add that origin to <code>connect-src</code>.</li>
+        <li>Remove the localhost origins from <code>CORS_ORIGINS</code> before a public host.</li>
+        <li>Stop using PHP’s built-in server once it is public. The manual treats that server as a development tool.</li>
+      </ul>
+
+      <p class="note"><a href="archive.html">Back to the archive</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© Jade Zhao · 赵郎溪</p>
+      <p><a href="./">Home</a> · <a href="archive.html">Archive</a> · <a href="https://jadexzhao.github.io/jadexzhao/">jadexzhao</a></p>
+    </div>
+  </footer>
+</body>
+</html>
