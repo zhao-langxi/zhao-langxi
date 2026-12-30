@@ -1,10 +1,29 @@
 # 赵郎溪 · Zhao Langxi
 
-Personal archive door for Jade Zhao: come-to-IU notes, photography, and Spain days.
+Academic portfolio for Jade Zhao, focused on security, privacy, student mentoring and community computing.
 
-Live: [zhao-langxi.github.io/zhao-langxi](https://zhao-langxi.github.io/zhao-langxi/)
+Live: [zhao-langxi.github.io/zhao-langxi](https://zhao-langxi.github.io/zhao-langxi/) (changes remain local until pushed and deployed).
 
-Mostly not a résumé. For roles and projects, see the portfolio: [jadexzhao.github.io/jadexzhao](https://jadexzhao.github.io/jadexzhao/).
+## Current public site
+
+- `index.html` … academic homepage covering ASPIRE Lab, Hudson & Holland and Middle Way House
+- `css/academic.css` … responsive academic layout
+- `assets/academic-*` … favicon, touch icon, social preview art and OpenMoji graphics
+- `robots.txt`, `sitemap.xml` … public page discovery
+
+The GitHub Pages workflow deploys only this academic homepage and its supporting assets. It does not copy the previous photography archive, its database, the PDF, PHP files, JavaScript or personal pages. Those files are retained in the repository; changing the deployment scope does not remove existing Git history or make a public repository private.
+
+Unmodified emoji graphics are provided by [OpenMoji](https://openmoji.org/) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The research content summarises reviewed publications at a high level, not independently reproduced experiments or private research data. The public academic page has no JavaScript, analytics, external embeds or contact forms. Its media and emoji are served locally.
+
+Local preview from the repository root:
+
+```sh
+python3 -m http.server 8000
+```
+
+## Previous archive (retained for local reference)
 
 ## What’s here
 
@@ -35,7 +54,7 @@ php -S localhost:8000 archive-api/router.php
 
 The router script is required. Details, the Docker build, and host options are in `archive-api/README.md`. No host has been chosen.
 
-GitHub Pages publishes the HTML, CSS, JavaScript, `data/photos.json`, and `data/archive.db`. It does not publish `archive-api/`.
+The previous Pages deployment included HTML, CSS, JavaScript, photos and archive data. Those are no longer part of the current Pages workflow. Local PHP remains available for archive work.
 
 ## Other doors
 
